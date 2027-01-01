@@ -1,0 +1,10 @@
+{"name":"Sai Kiran M",
+"headline":"Engineering Student | Python Developer | Aspiring Machine Learning Engineer",
+"intro":"I’m a B.Tech student who enjoys Python and exploring how machine learning and AI can solve real problems.",
+"about":["I am pursuing a B.Tech at Malla Reddy Deemed to be University. [ADD BRANCH AND YEARS]","My interests are Python programming, Machine Learning, Artificial Intelligence and technology.","My goal is to become a skilled technology professional and build innovative, real-world solutions.","[ADD YOUR PERSONAL JOURNEY: what got you started]"],
+"skills":[["Python Programming",null],["Machine Learning",null],["Artificial Intelligence",null],["HTML and CSS",null],["JavaScript",null],["Microsoft Office",null],["PowerPoint",null],["Problem Solving",null],["Communication Skills",null]],
+"projects":[{"title":"[PROJECT TITLE]","image":"","problem":"[PROBLEM IT SOLVES]","description":"[WHAT YOU BUILT]","tech":["[TECHNOLOGY]"],"features":["[KEY FEATURE]"],"github":"","demo":""}],
+"journey":[["Education","B.Tech, Malla Reddy Deemed to be University","[ADD YEARS]"],["Technical learning","Python, Machine Learning and AI","[ADD COURSES]"],["Extracurricular","NCC Cadet","[ADD UNIT, YEARS AND ACTIVITIES]"]],
+"achievements":[["Technical certificates","[ADD CERTIFICATE, ISSUER, DATE, LINK]"],["Workshops","[ADD WORKSHOP]"],["Internships","[ADD INTERNSHIP, IF ANY]"],["Project competitions","[ADD COMPETITION AND RESULT]"],["Other","[ADD ACCOMPLISHMENT]"]],
+"email":"",
+"social":{"Instagram":"","LinkedIn":"","GitHub":"","YouTube":"","Facebook":""}}
